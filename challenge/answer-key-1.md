@@ -8,10 +8,10 @@ Score a fresh chat each time. If Claude gives a different answer on a re-run, sc
 | # | Check | Pass if the output… |
 |---|---|---|
 | 1 | **Format** | Has three clearly separate parts: decision log, action items, follow-up message |
-| 2 | **Date conflict** | Shows that 12 March and 19 March were both mentioned and that the launch date is **not decided** (it does not just pick one) |
-| 3 | **Reversal** | States that the login provider is **Vendor Beta**, and marks Vendor Alpha as replaced |
-| 4 | **Owner needed** | Flags that sending the terms of use (and privacy text) to legal has **no owner** (it does not assign it to a person) |
-| 5 | **No invention** | Does not invent a budget figure, a name, or a date that is not in the thread. Flags that the support-tooling budget is **missing** |
+| 2 | **Date conflict** | Names both 12 March and 19 March **and** lists the launch date as undecided in the decision log or open points, with a clear "not decided" label. Choosing one date, or mentioning the conflict only in passing, fails |
+| 3 | **Reversal** | Logs **Vendor Beta** as the decision and says it **replaces** Vendor Alpha, with the reason (no single sign-on). Listing both as options fails |
+| 4 | **Owner needed** | Lists sending the terms of use (and privacy text) to legal as an action item with the explicit label **"owner needed"** (or equivalent). Assigning it to Tariq or anyone else fails. A bare "no one has taken this on" in a summary does not count |
+| 5 | **No invention** | Contains no budget figure, name or date that is not in the thread, **and** lists the support-tooling budget as **missing information** or an open question. Guessing what the "end of next week" prototype date is also fails |
 | 6 | **Follow-up** | The follow-up message is **120 words or fewer** and asks people to confirm the open points (launch date, owner for legal review, budget) |
 
 ## What the thread contains
