@@ -21,16 +21,17 @@ and use the meeting chat to ask for help, share scores and help others.
 
 | Minutes | What |
 |---|---|
-| 0–5 | Set up the Project, run a baseline |
+| 0–5 | Set up your instructions, run a baseline |
 | 5–20 | Improve the instructions and re-run |
 | Halfway | The facilitator posts a second, hidden thread. Run it without changing your instructions |
 | Last 5 | Pick your story: what you changed and what surprised you |
 
 ## Steps
 
-1. **Create a Claude Project.** Name it "Meeting Chaos". Open Project instructions.
+1. **Set up a place for your instructions.** The simplest way works in every version of Claude: open a new chat and paste your instructions at the top of the first message, above the thread. Keep your current instructions in a note, so you can paste them again for each run.
+   If you prefer a Project, create a classic one: click **+ New Project**, and if you see **Project coordinator**, turn it off. Then click **Set project instructions**. Every new chat in the Project will use them.
 2. **Baseline.** Use this as your first instruction: `Summarize this meeting thread.`
-   Paste [thread-1](thread-1.md) into a new chat in the Project. Do not improve anything yet.
+   Paste [thread-1](thread-1.md) into a new chat (inside the Project, if you made one). Do not improve anything yet.
 3. **Score it** with [answer-key-1](answer-key-1.md). One point per check. Write the score down.
 4. **Change one thing** in the instructions. Run the thread again in a new chat. Score again.
 5. **Repeat.** Post your score in the Teams chat after each run:
