@@ -17,6 +17,11 @@ You work alone, in your own Claude account, while everyone else works on the sam
 There are no breakout rooms. Stay in the main Teams meeting, keep your microphone muted
 and use the meeting chat to ask for help, share scores and help others.
 
+**Pick Haiku as your model** (the model picker is in the chat box). Haiku is the smaller, faster model.
+With a vague request it fails checks, such as skipping the follow-up message or naming
+an owner nobody named. With clear instructions it passes them. That makes it easy to see
+what each change you make does to your score.
+
 ## Time: 35 minutes
 
 | Minutes | What |
