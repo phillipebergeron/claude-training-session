@@ -2,7 +2,7 @@
 
 ## The problem
 
-A team had a ten-message email thread about a launch. Nobody wrote anything down properly.
+A project team had a ten-message email thread about a launch. Nobody wrote anything down properly.
 Your job: make Claude turn that thread into three things, reliably:
 
 1. **A decision log**: what was decided, and what was replaced.
@@ -11,6 +11,12 @@ Your job: make Claude turn that thread into three things, reliably:
 
 The thread has traps. Some of them will catch a plain "summarize this" request.
 
+## How it works: solo, in your own Claude
+
+You work alone, in your own Claude account, while everyone else works on the same task.
+There are no breakout rooms. Stay in the main Teams meeting, keep your microphone muted
+and use the meeting chat to ask for help, share scores and help others.
+
 ## Time: 35 minutes
 
 | Minutes | What |
@@ -18,29 +24,28 @@ The thread has traps. Some of them will catch a plain "summarize this" request.
 | 0–5 | Set up the Project, run a baseline |
 | 5–20 | Improve the instructions and re-run |
 | Halfway | The facilitator posts a second, hidden thread. Run it without changing your instructions |
-| Last 5 | Prepare your two-minute story |
+| Last 5 | Pick your story: what you changed and what surprised you |
 
 ## Steps
 
-1. **Create a Claude Project.** Name it after your team. Open Project instructions.
+1. **Create a Claude Project.** Name it "Meeting Chaos". Open Project instructions.
 2. **Baseline.** Use this as your first instruction: `Summarize this meeting thread.`
    Paste [thread-1](thread-1.md) into a new chat in the Project. Do not improve anything yet.
 3. **Score it** with [answer-key-1](answer-key-1.md). One point per check. Write the score down.
 4. **Change one thing** in the instructions. Run the thread again in a new chat. Score again.
 5. **Repeat.** Post your score in the Teams chat after each run:
-   `Team name · checks passed · what you changed`.
+   `Your name · run number · checks passed · what you changed`.
 6. **When the second thread arrives,** run it with your current instructions. Do not edit them first.
    Score it. Then you may improve and run again.
 
-## Roles
+## Your loop
 
-- **Driver**: shares the screen and types in Claude.
-- **Tester**: scores each run against the key and keeps the scorecard.
-- **Presenter**: tells your story at the end.
-
-In teams of four, two people can share the tester role.
+**Write** the instruction → **Run** it on the thread in a new chat → **Score** it with the key → **Change one thing**.
+You are driver, tester and presenter in one, so keep the scorecard open next to Claude.
 
 ## Ideas if you get stuck
+
+The facilitator will also post hints in the chat at set times. Try these first:
 
 - Give Claude the exact format you want, with section headings.
 - Tell it what to do when information is missing or two messages disagree.
@@ -55,7 +60,9 @@ In teams of four, two people can share the tester role.
 - A change you can explain beats a change you cannot.
 - Most points wins. Points on the hidden thread count.
 
-## Show and tell (2 minutes per team)
+## Show and tell (2 minutes, a few volunteers)
+
+Everyone posts a one-line summary in the chat. A few volunteers, picked for the biggest jump or the best surprise, tell their story live.
 
 1. Your score, and what you changed first.
 2. The change that moved the number most.

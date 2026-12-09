@@ -1,6 +1,6 @@
 # Scorecard
 
-Copy this table into a note or a chat. One row per run.
+Copy this table into a note. One row per run. You keep your own scorecard.
 
 | Run | Thread | What we changed | Format | Date conflict | Reversal | Owner needed | No invention | Follow-up | Total (max 6) |
 |---|---|---|---|---|---|---|---|---|---|
@@ -11,4 +11,4 @@ Copy this table into a note or a chat. One row per run.
 | H1 | Hidden thread | No changes | | | | | | | |
 | H2 | Hidden thread | | | | | | | | |
 
-Post after every run in the Teams chat: `Team name · checks passed · what you changed`.
+Post after every run in the Teams chat: `Your name · run number · checks passed · what you changed`.

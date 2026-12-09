@@ -5,9 +5,10 @@ Everything runs in your normal Claude.ai account. You do not need an API key or 
 
 ## Hour 2 challenge: Meeting Chaos
 
-Your team gets a messy email thread with traps hidden in it. Build instructions in a Claude Project
+You get a messy email thread with traps hidden in it. You work solo, in your own Claude account,
+while the whole group works on the same task in the Teams meeting. Build instructions in a Claude Project
 that turn the thread into a clean decision log, action items and a follow-up message.
-Then score yourselves with six pass or fail checks.
+Then score yourself with six pass or fail checks.
 
 | File | What it is |
 |---|---|
@@ -16,12 +17,12 @@ Then score yourselves with six pass or fail checks.
 | [challenge/answer-key-1.md](challenge/answer-key-1.md) | The six checks and the answer key for thread 1 |
 | [challenge/scorecard.md](challenge/scorecard.md) | A table to track your runs |
 
-A second thread is released halfway through, and you run the same instructions on it without changes.
+A second thread is released halfway through, and you run your same instructions on it without changes.
 
 ## After the session
 
 Reuse what you built. A Claude Project with good instructions can process any meeting thread.
-Keep the instructions in a shared Project or turn them into a skill for your team.
+Keep the instructions in a shared Project or turn them into a skill to share with your team.
 
 ## Notes
 
